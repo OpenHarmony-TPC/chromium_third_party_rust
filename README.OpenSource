@@ -1,11 +1,11 @@
 [
     {
-        "Name": "chromium:json",
-        "License":
-        "License File":
+        "Name": "rust",
+        "License": "Apache-2.0",
+        "License File": "LICENSE.txt",
         "Version Number": "ca5782632fc8dc3f9cf2f22055b87f910cad761f",
         "Owner": "huangjiewen2@huawei.com",
         "Upstream URL": "https://chromium.googlesource.com/external/github.com/serde-rs/json@ca5782632fc8dc3f9cf2f22055b87f910cad761f",
-        "Description": "第三方软件rust"
+        "Description": "第三方软件rust，一种静态类型语言，因此变量和表达式类型会在编译时就被检查并确认，这有助于增强内存安全性和错误检测，从而提高架构的可靠性"
     }
 ]
